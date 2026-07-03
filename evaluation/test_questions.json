@@ -1,0 +1,18 @@
+[
+  {"question": "What is the monthly fee for the Essential Chequing account?", "expected_source": "everyday-banking-fee-schedule.md"},
+  {"question": "How can I get the monthly fee waived on my chequing account?", "expected_source": "everyday-banking-fee-schedule.md"},
+  {"question": "How much does an NSF charge cost?", "expected_source": "everyday-banking-fee-schedule.md"},
+  {"question": "What does deposit insurance cover and up to how much?", "expected_source": "deposit-insurance-summary.md"},
+  {"question": "Is cryptocurrency protected by deposit insurance?", "expected_source": "deposit-insurance-summary.md"},
+  {"question": "Are TFSA deposits insured separately from my regular savings?", "expected_source": "deposit-insurance-summary.md"},
+  {"question": "What is the minimum down payment for a $600,000 home?", "expected_source": "mortgage-basics-guide.md"},
+  {"question": "What is the penalty for breaking a fixed-rate mortgage early?", "expected_source": "mortgage-basics-guide.md"},
+  {"question": "How much can I prepay on my mortgage each year without a penalty?", "expected_source": "mortgage-basics-guide.md"},
+  {"question": "Do international students qualify for the free student account?", "expected_source": "student-banking-policy.md"},
+  {"question": "What happens to my student account after I graduate?", "expected_source": "student-banking-policy.md"},
+  {"question": "What should I do if I see a transaction I didn't make?", "expected_source": "fraud-and-dispute-policy.md"},
+  {"question": "Will the bank ever ask me for my one-time security code?", "expected_source": "fraud-and-dispute-policy.md"},
+  {"question": "How long does a dispute investigation take?", "expected_source": "fraud-and-dispute-policy.md"},
+  {"question": "What is the best stock to buy right now?", "expected_source": null},
+  {"question": "What is the capital of Australia?", "expected_source": null}
+]
